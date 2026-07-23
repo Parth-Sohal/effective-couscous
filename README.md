@@ -51,7 +51,7 @@ A beginner-friendly REST API built using Node.js and Express.js while learning b
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Parth-Sohal/effective-couscous/tree/main
 cd notes-api
 npm install
 npm start
